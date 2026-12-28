@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Vincent's Portfolio</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./styles.css">
+	<script src="./scripts.js"></script>
+	<link rel="icon" type="image/jpg" href="./imgs/favicon.jpg">
+</head>
+<body>
+	<header>
+		<a href="#" class="logo-holder">
+			<div class="logo">L</div>
+			<div class="logo-text">Vincent's Portfoilo website</div>
+		</a>
+		<nav>
+			<ul id="menu">
+				<li>
+					<a href="#">Home</a>
+				</li>
+				<li>
+					<a href="#skills">Skills</a>
+				</li>
+				<li>
+					<a href="#projects">Projects</a>
+				</li>
+				<li>
+					<button type="button" class="button contact-trigger" data-open-contact>Contact Me</button>
+				</li>
+			</ul>
+			<a href="#" class="mobile-toggle" onClick="toggleMobileMenu();">
+				<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+					<path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h10"/>
+				</svg>
+			</a>
+		</nav>
+	</header>
+	<main>
+		<section class="hero container">
+			<div class="hero-blue">
+				<div>
+					<h1><small>Hi I'm</small>
+						Vincent Adesina
+					</h1>
+					<p>
+						Skilled Web and Mobile App Developer and Graphic Designer, experienced in both front-end and back-end development, with expertise in HTML, CSS, JavaScript, Flutter-Dart or ReactNative and Python. Proficient in API development and server-side scripting, dedicated to creating secure and efficient web solutions. Eager to leverage technical skills and collaborative abilities to drive innovative web projects forward.. <span>I'm interested in AI topics which is why I also add things like ChatGPT or Claude AI into my projects these days.</span>
+					</p>
+					<div class="call-to-action">
+						<a href="./Vincent_Adesina_Resume.pdf" class="button black">
+							View Resume
+						</a>
+						<button type="button" class="button yellow contact-trigger" data-open-contact>
+							Contact Me
+						</button>
+					</div>
+					<div class="social-links">
+						<a href="#">
+							<img src="./imgs/github.png" alt="GitHub" width="48" />
+						</a>
+						<a href="#">
+							<img src="./imgs/linkedin.png" alt="LinkedIn" width="48" />
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="hero-yellow">
+				<img src="./imgs/hero-image.png" alt="Vincent Adesina" width="100%" />
+			</div>
+		</section>
+		<section class="logos container">
+			<div class="marquee">
+				<div class="track">
+					<img src="./imgs/html.png" alt="HTML" width="128" />
+					<img src="./imgs/css.png" alt="CSS" width="128" />
+					<img src="./imgs/javascript.png" alt="JS" width="128" />
+					<img src="./imgs/sass.png" width="128" alt="Sass" />
+					<img src="./imgs/react.png" width="128" alt="React" />
+					<img src="./imgs/nextjs.png" width="128" alt="Next JS" />
+					<img src="./imgs/azure.png" width="128" alt="Azure" />
+					<img src="./imgs/vscode.png" width="128" alt="VS Code" />
+					<img src="./imgs/python.png" width="128" alt="Python" />
+					<img src="./imgs/html.png" alt="HTML" width="128" />
+					<img src="./imgs/css.png" alt="CSS" width="128" />
+					<img src="./imgs/javascript.png" alt="JS" width="128" />
+					<img src="./imgs/sass.png" width="128" alt="Sass" />
+					<img src="./imgs/react.png" width="128" alt="React" />
+					<img src="./imgs/nextjs.png" width="128" alt="Next JS" />
+					<img src="./imgs/azure.png" width="128" alt="Azure" />
+					<img src="./imgs/vscode.png" width="128" alt="VS Code" />
+					<img src="./imgs/python.png" width="128" alt="Python" />
+				</div>
+			</div>
+		</section>
+		<section id="skills" class="skills container">
+			<h2>
+				<small>About Me</small>
+				Skills
+			</h2>
+			<div class="holder-blue">
+				<div class="left-column">
+					<h3>Frontend</h3>
+					<ul>
+						<li>HTML</li>
+						<li>CSS</li>
+						<li>JavaScript</li>
+						<li>React</li>
+						<li>Angular</li>
+						<li>Vue</li>
+					</ul>
+					<h3>Backend</h3>
+					<ul>
+						<li>Node.js</li>
+						<li>Express</li>
+						<li>Python</li>
+						<li>Java</li>
+						<li>PHP</li>
+						<li>ReactNative</li>
+						<li>Flutter/Dart</li>
+					</ul>
+				</div>
+				<div class="right-column">
+					<h3>A bit about me</h3>
+					<p>
+						I'm
+Vincent Adesina
+Skilled Web and Mobile App Developer and Graphic Designer, experienced in both front-end and back-end development, with expertise in HTML, CSS, JavaScript, Flutter-Dart or ReactNative and Python. Proficient in API development and server-side scripting, dedicated to creating secure and efficient web solutions!
+					</p>
+					<p>
+						I'm currently working on a project that uses Azure AI to create a chatbot that can help answer questions about web development.  I'm also working on a project that uses React and Next.js to create a portfolio website design that looks good.
+					</p>
+				</div>
+			</div>
+		</section>
+		<section class="work-experience container">
+			<h2>
+				<small>Recent</small>
+				Work Experience
+			</h2>
+			<div class="jobs">
+				<article>
+					<figure>
+						<div>
+							<img src="./imgs/workplace-1.PNG" alt="Workplace 1 - Coding Instructor" width="100%" />
+							<figcaption>
+								Workplace - 1 Freelance Web & Mobile App Development, Online and Offline Coding Instructor
+							</figcaption>
+						</div>
+					</figure>
+					<h3>Coding Instructor</h3>
+					<div>Since 2017 till Date</div>
+					<p>I Offer Both Online/Offline coding Training using HTML, CSS, JS, Python and more</p>
+				</article>
+				<article>
+					<figure>
+						<div>
+							<img src="./imgs/workplace-2.PNG" alt="Workplace 2 - Asfaleia Consulting Services" width="100%" />
+							<figcaption>
+								Workplace 2- Asfaleia Consulting Services
+							</figcaption>
+						</div>
+					</figure>
+					<h3>Asfaleia Consulting Services</h3>
+					<div>2023-Till Date</div>
+					<p>IT Instructor, Web Developer and Graphic Expert </p>
+				</article>
+				<article>
+					<figure>
+						<div>
+							<img src="./imgs/workplace-3.PNG" alt="Workplace 3 - Astral Ingerated Seafood" width="100%" />
+							<figcaption>
+								Workplace 3- Astral Ingerated Seafood Ltd
+							</figcaption>
+						</div>
+					</figure>
+					<h3>Astral Ingerated Seafood Ltd</h3>
+					<div>2020-2022</div>
+					<p>Web Developer and Graphic Artist for A Seafood Processing Company.</p>
+				</article>
+
+				<article>
+					<figure>
+						<div>
+							<img src="./imgs/workplace-4.PNG" alt="Workplace 4 - 
+							
+							Kingdom Heritage Summer Bootcamp" width="100%" />
+							<figcaption>
+								Kingdom Heritage Summer Bootcamp
+							</figcaption>
+						</div>
+					</figure>
+					<h3>Kingdom Heritage Summer Bootcamp</h3>
+					<div>Every Month of August.</div>
+					<p>Coding Instructor For Teenagers Preteens.</p>
+				</article>
+				
+			</div>
+		</section>
+		<section id="projects" class="bento container">
+			<h2>
+				<small>
+					Previous
+				</small>
+				Completed Projects
+			</h2>
+			<div class="bento-grid">
+				<a href="https://asfaleia.ng" class="bento-item">
+					<img src="./imgs/bento-1.PNG" alt="Asfaleia Image" width="100%" />
+				</a>
+				<a href="#" class="bento-item">
+					<img src="./imgs/bento-2.PNG" alt="Anah" width="100%" />
+				</a>
+				<a href="#" class="bento-item">
+					<img src="./imgs/bento-3.PNG" alt="Handover" width="100%" />
+				</a>
+
+			</div>
+		</section>
+		<section class="chatbot container">
+			<h2>
+				<small>
+					Talk to me
+				</small>
+				Chatbot
+			</h2>
+			<div class="chatbot-blue">
+				<div class="chat-info">
+					<h3>Azure AI Chatbot</h3>
+					<p>I've put together a chatbot here which knows all my skills, work experience and has a copy of my CV/Resume. You can use it to ask questions about me to get a better idea of who I am and what I've done.</p>
+					<p>You can also download my resume here if you want to take a look at it.  I'm currently looking for new opportunities so if you have a project you think I'd be a good fit for, please get in touch!</p>
+					<a href="./Vincent_Adesina_Resume.pdf" class="button black">Download Resume</a>
+				</div>
+				<div class="chat-box">
+					<div class="scroll-area">
+						<ul id="chat-log">
+							<li>
+								<span class="avatar bot">AI</span>
+								<div class="message">
+									Hi, I'm a friendly chatbot that lets you interact with this portfolio and CV. How can I help?
+								</div>
+							</li>
+							<li>
+								<span class="avatar user">User</span>
+								<div class="message">
+									I have a question to ask you about this resume
+								</div>
+							</li>
+						</ul>
+					</div>
+					<div class="chat-message">
+						<input type="text" placeholder="Hey Vincent, what skills are you best at?">
+						<button class="button black">Send</button>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<!-- Contact form popup -->
+	<div class="contact-modal" id="contactModal" aria-hidden="true">
+		<div class="contact-modal-backdrop" data-close-contact></div>
+		<section class="contact-dialog" role="dialog" aria-modal="true"
+			aria-labelledby="contactTitle" aria-describedby="contactDescription">
+			<button type="button" class="contact-close" aria-label="Close contact form"
+				data-close-contact>&times;</button>
+			<h2 id="contactTitle">Contact Me</h2>
+			<p id="contactDescription">Have a project or opportunity in mind? Send me a message.</p>
+
+			<form id="contactForm">
+				<label for="contactName">Name <span aria-hidden="true">*</span></label>
+				<input type="text" id="contactName" name="name" placeholder="Your full name" required>
+
+				<label for="contactEmail">Email <span aria-hidden="true">*</span></label>
+				<input type="email" id="contactEmail" name="email" placeholder="you@example.com" required>
+
+				<label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+				<textarea id="contactMessage" name="message" rows="5"
+					placeholder="Write your message here..." required></textarea>
+
+				<button type="submit" class="button black contact-submit">Submit Message</button>
+				<input type="text" name="website" tabindex="-1" autocomplete="off" style="display:none">
+				<p class="contact-note" role="status"></p>
+			</form>
+		</section>
+	</div>
+
+	<!-- Thank you popup -->
+	<div class="contact-modal" id="thankYou" role="alertdialog" aria-labelledby="thankYouTitle">
+		<div class="contact-modal-backdrop"></div>
+		<div class="contact-dialog" style="text-align:center">
+			<h2 id="thankYouTitle" style="margin-right:0">Thank you for contacting me!</h2>
+			<p>Your message has been sent. Taking you back to the home page...</p>
+		</div>
+	</div>
+
+	<style>
+		/* Contact popup */
+		.contact-trigger { cursor: pointer; border: 0; font: inherit; }
+		.contact-modal {
+			position: fixed; inset: 0; z-index: 9999; display: none;
+			align-items: center; justify-content: center; padding: 20px;
+		}
+		.contact-modal.is-open { display: flex; }
+		.contact-modal-backdrop {
+			position: absolute; inset: 0; background: rgba(10, 20, 40, .72);
+			backdrop-filter: blur(4px);
+		}
+		.contact-dialog {
+			position: relative; z-index: 1; width: min(100%, 520px);
+			max-height: 90vh; overflow-y: auto; padding: 32px;
+			background: #fff; color: #1b1b1b; border-radius: 20px;
+			box-shadow: 0 24px 70px rgba(0,0,0,.3);
+		}
+		.contact-dialog h2 { margin: 0 35px 8px 0; font-size: 1.8rem; }
+		.contact-dialog > p { margin: 0 0 22px; color: #555; }
+		.contact-close {
+			position: absolute; top: 12px; right: 16px; border: 0;
+			background: transparent; font-size: 2rem; line-height: 1;
+			cursor: pointer; color: #333;
+		}
+		.contact-dialog form { display: flex; flex-direction: column; gap: 9px; }
+		.contact-dialog label { margin-top: 7px; font-weight: 600; }
+		.contact-dialog label span { color: #c0392b; }
+		.contact-dialog input, .contact-dialog textarea {
+			width: 100%; box-sizing: border-box; padding: 12px 14px;
+			border: 1px solid #cbd2dc; border-radius: 9px;
+			font: inherit; background: #fff; color: #222;
+		}
+		.contact-dialog input:focus, .contact-dialog textarea:focus {
+			outline: 2px solid #1f5fd6; border-color: #1f5fd6;
+		}
+		.contact-dialog textarea { resize: vertical; min-height: 125px; }
+		.contact-submit { margin-top: 12px; cursor: pointer; border: 0; }
+		.contact-note { margin: 3px 0 0; color: #666; font-size: .82rem; text-align: center; }
+		body.contact-modal-open { overflow: hidden; }
+		@media (max-width: 520px) {
+			.contact-dialog { padding: 25px 20px; }
+		}
+	</style>
+
+	<script>
+		(() => {
+			const modal = document.getElementById('contactModal');
+			const form = document.getElementById('contactForm');
+			const openButtons = document.querySelectorAll('[data-open-contact]');
+			const closeButtons = modal.querySelectorAll('[data-close-contact]');
+			const nameInput = document.getElementById('contactName');
+
+			function openContact() {
+				modal.classList.add('is-open');
+				modal.setAttribute('aria-hidden', 'false');
+				document.body.classList.add('contact-modal-open');
+				window.setTimeout(() => nameInput.focus(), 50);
+			}
+
+			function closeContact() {
+				modal.classList.remove('is-open');
+				modal.setAttribute('aria-hidden', 'true');
+				document.body.classList.remove('contact-modal-open');
+			}
+
+			openButtons.forEach(button => button.addEventListener('click', openContact));
+			closeButtons.forEach(button => button.addEventListener('click', closeContact));
+
+			document.addEventListener('keydown', event => {
+				if (event.key === 'Escape' && modal.classList.contains('is-open')) {
+					closeContact();
+				}
+			});
+
+			const submitButton = form.querySelector('.contact-submit');
+			const note = form.querySelector('.contact-note');
+
+			function showThankYou() {
+				closeContact();
+				document.getElementById('thankYou').classList.add('is-open');
+				document.body.classList.add('contact-modal-open');
+				// Back to the home page after 3 seconds
+				window.setTimeout(() => window.location.replace('index.html'), 3000);
+			}
+
+			form.addEventListener('submit', async event => {
+				event.preventDefault();
+				if (!form.reportValidity()) return;
+
+				submitButton.disabled = true;
+				submitButton.textContent = 'Sending...';
+				note.textContent = '';
+
+				// Give up after 15 seconds so the button never stays stuck
+				const controller = new AbortController();
+				const timer = setTimeout(() => controller.abort(), 15000);
+
+				try {
+					const response = await fetch('send.php', {
+						method: 'POST',
+						body: new FormData(form),
+						signal: controller.signal
+					});
+					const result = await response.json();
+					if (!response.ok || !result.success) {
+						throw new Error(result.message || 'Request failed');
+					}
+					form.reset();
+					showThankYou();
+				} catch (error) {
+					console.error(error);
+					note.textContent = 'Sorry, your message was not sent. Please email vindamos7@gmail.com.';
+				} finally {
+					clearTimeout(timer);
+					submitButton.disabled = false;
+					submitButton.textContent = 'Submit Message';
+				}
+			});
+		})();
+	</script>
+
+</body>
+</html>
+
+
+
+
